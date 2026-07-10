@@ -121,8 +121,45 @@ nav{
 
 
 
+/* CSS for Meat the speaker */
+.meet-speaker-title{
+    text-align: center;
+    margin: 40px 0;
+    padding-top: 60px;
+}
 
+.meet-speaker-title h1{
+    font-size: 50px;
+}
+.speakers-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    
+}
 
+.speaker-container{
+    border: .5px solid rgb(220, 219, 219);
+    border-radius: 10px;
+    background-color: rgb(249, 249, 249);
+    overflow: hidden;
+}
+ .speaker-container img{
+    max-width: 100%;
+      object-fit: cover;
+    display: block;
+    
+ }
+
+ .speaker-title{
+    padding: 30px 20px;
+    line-height: 1.8;
+ }
+
+ .speaker-title p:first-child{
+    color: #1D4ED8;
+    font-weight: bold;
+ }
 
 
 

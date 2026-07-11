@@ -259,6 +259,10 @@ nav {
     margin-bottom: 20px;
 }
 
+.why-atten-title h1{
+    font-size: 40px;
+}
+
 .why-atten-title p {
     padding: 5px 300px;
     color: rgb(80, 79, 79);
@@ -384,3 +388,84 @@ nav {
     font-size: 40px;
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer area start */
+
+footer{
+    background-color: #0D1B2A;
+    padding: 80px 0px;
+    color: white;
+    
+}
+
+
+.logo-social-media-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #1d4fd85e;
+    padding-bottom: 50px;
+    
+}
+.social-media-section ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    
+}
+
+.social-media-section ul li{
+    border: 1px solid #4141efd5;
+    border-radius: 100%;
+    padding: 10px;
+    height: 25px;
+    width: 30x;
+    margin: auto;
+    text-align: center;
+font-size: 20px;
+cursor: pointer;
+background-color: #1d4fd84f;
+}
+
+.social-media-section ul li:first-child{
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 30px;
+    text-align: center;
+    padding-top: 15px;
+    background-color: #1d4fd800;
+
+    
+}
+
+.copyright-section{
+    text-align: center;
+    padding-top: 60px;
+    font-weight: bold;
+}
+.copyright-section span{
+    color: #4572ed;
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     font-family: "Open Sans", sans-serif;
@@ -6,14 +6,14 @@
 
 
 /* this container use for all section */
-.container{
-    max-width: 1200px; 
+.container {
+    max-width: 1200px;
     margin: auto;
 }
 
 
 /* Use for all Common Button */
-.common-btn{
+.common-btn {
     padding: 10px 20px;
     margin: 0;
     cursor: pointer;
@@ -25,27 +25,27 @@
 }
 
 
-nav{
+nav {
     display: flex;
     justify-content: space-between;
-    
+
     padding: 10px 0;
 }
 
-.logo{
+.logo {
     display: flex;
     align-items: center;
     gap: 10px;
     cursor: pointer;
-    
+
 }
 
-.logo-text{
+.logo-text {
     display: flex;
     flex-direction: column;
 }
 
-.logo-text h2{
+.logo-text h2 {
     margin: 0;
     line-height: 1;
     font-size: 20px;
@@ -53,14 +53,14 @@ nav{
     font-weight: bold;
 }
 
-.navigation{
+.navigation {
     display: flex;
     justify-content: space-between;
     gap: 150px;
     align-items: center;
 }
 
-.navigation ul{
+.navigation ul {
     list-style: none;
     display: flex;
     justify-content: space-between;
@@ -70,22 +70,22 @@ nav{
 
 }
 
-.navigation ul li{
+.navigation ul li {
     display: inline-block;
     transition: transform .2s;
 }
 
-.navigation ul li:hover{
+.navigation ul li:hover {
     color: blue;
     text-decoration: underline;
-    
+
 }
 
 
 
 
 /* CSS for Hero Section */
-.hero-content{
+.hero-content {
     max-width: 1200px;
     justify-content: center;
     text-align: center;
@@ -93,27 +93,27 @@ nav{
     margin: auto;
 }
 
-.hero-content h1{
+.hero-content h1 {
     padding-top: 100px;
     font-size: 70px;
 }
 
-.hero-content p{
+.hero-content p {
     padding: 30px 250px;
 }
 
-.hero-content button{
+.hero-content button {
     margin-top: 180px;
 }
 
-.hero-parent{
+.hero-parent {
     background: url(./images/banner.jpg);
     min-height: 600px;
 
 }
 
-.hero-sub-parent{
-    background: rgba(0,0,0,0.6);
+.hero-sub-parent {
+    background: rgba(0, 0, 0, 0.6);
     min-height: 600px;
 
 }
@@ -122,44 +122,46 @@ nav{
 
 
 /* CSS for Meat the speaker */
-.meet-speaker-title{
+.meet-speaker-title {
     text-align: center;
     margin: 40px 0;
     padding-top: 60px;
 }
 
-.meet-speaker-title h1{
+.meet-speaker-title h1 {
     font-size: 50px;
 }
-.speakers-container{
+
+.speakers-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    
+
 }
 
-.speaker-container{
+.speaker-container {
     border: .5px solid rgb(220, 219, 219);
     border-radius: 10px;
     background-color: rgb(249, 249, 249);
     overflow: hidden;
 }
- .speaker-container img{
-    max-width: 100%;
-      object-fit: cover;
-    display: block;
-    
- }
 
- .speaker-title{
+.speaker-container img {
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+
+}
+
+.speaker-title {
     padding: 30px 20px;
     line-height: 1.8;
- }
+}
 
- .speaker-title p:first-child{
+.speaker-title p:first-child {
     color: #1D4ED8;
     font-weight: bold;
- }
+}
 
 
 
@@ -168,62 +170,65 @@ nav{
 
 
 
- /* CSS for Secure Your Spot */
+/* CSS for Secure Your Spot */
 
- .secure-section-title{
+.secure-section-title {
     text-align: center;
     margin: 50px auto;
     padding-top: 40px;
     line-height: 2;
- }
+}
 
- .secure-section-title h1{
+.secure-section-title h1 {
     font-size: 50px;
- }
+}
 
-.secure-spot-card-section{
+.secure-spot-card-section {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-    
-} 
 
-.secure-card{
+}
+
+.secure-card {
     border: .5px solid rgb(227, 224, 224);
     border-radius: 10px;
     padding: 10px 25px;
-    
+
 }
 
-.card-description ul li{
+.card-description ul li {
     list-style-position: inside;
     line-height: 2;
 
 }
 
-.card-description ul li::marker{
+.card-description ul li::marker {
     color: #1D4ED8;
 }
 
-.card-description{
+.card-description {
     padding: 20px 0px;
 }
-.card-pricing{
+
+.card-pricing {
     padding: 20px 0px;
     border-bottom: 2px solid #1D4ED8;
     line-height: 1.5;
-    
+
 }
-.card-pricing h1{
+
+.card-pricing h1 {
     font-size: 55px;
 }
-.card-btn{
-    
+
+.card-btn {
+
     border: 1px solid #1D4ED8;
     border-radius: 10px;
     background-color: white;
     font-weight: bold;
-    
+
     margin-top: 40px;
     font-size: 18px;
 
@@ -233,14 +238,149 @@ nav{
     color: #1D4ED8;
 }
 
-.secure-card:nth-child(2){
+.secure-card:nth-child(2) {
     background-color: #0D1B2A;
     color: white;
 }
 
-.secure-card:nth-child(2) .card-btn{
+.secure-card:nth-child(2) .card-btn {
     background-color: #1D4ED8;
     color: white;
 }
 
 
+
+
+
+/* CSS for Why Attend DevConf 2026 section */
+.why-atten-title {
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+.why-atten-title p {
+    padding: 5px 300px;
+    color: rgb(80, 79, 79);
+}
+
+.atten-feature-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.feature-cards img {
+    border-radius: 100%;
+    border: 2px solid #1D4ED8;
+    height: 40px;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+    background-color: #2c61e72d;
+
+}
+
+
+.feature-cards {
+    border: 2px solid #a8a9ac;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.feature-cards h3 {
+    text-align: center;
+    padding: 0px 10px;
+}
+
+.feature-cards p {
+    text-align: center;
+    padding: 10px 10px;
+    margin-bottom: 20px;
+}
+
+
+/* CSS for conference-statistics */
+
+.conference-statistics-parent {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+
+    border: 2px solid #a8a9ac;
+    border-radius: 20px;
+    margin: 40px auto;
+    padding: 20px;
+    justify-content: center;
+
+    background-color: #1d4fd82c;
+
+
+}
+
+.statistics-section {
+    border-right: 2px solid #1D4ED8;
+    text-align: center;
+
+
+}
+
+.statistics-section h1{
+    padding: 5px 0px;
+}
+
+.statistics-section:last-child {
+    border: none;
+}
+
+.statistics-icon {
+    font-size: 20px;
+    border: 1px solid #1D4ED8;
+    margin: auto;
+    padding: 10px;
+    height: 30px;
+    width: 30px;
+
+    text-align: center;
+    border-radius: 100%;
+    background-color: #1d4fd84e;
+}
+
+.statistics-section:first-child {
+    display: flex;
+    padding: 20px 10px;
+
+}
+
+
+.statistics-section:first-child h2 {
+    padding: 5px 0px;
+    text-align: left;
+}
+
+.statistics-section:first-child p {
+    text-align: left;
+    line-height: 1;
+    font-size: 15px;
+}
+
+.statistics-section:first-child button {
+    margin-top: 15px;
+    display: block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #1D4ED8;
+    cursor: pointer;
+}
+
+.statistics-section:first-child .statistics-icon {
+    border: none;
+    background-color: #0d1b2a00;
+    margin: 0px 20px;
+    font-size: 40px;
+
+}
